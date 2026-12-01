@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Projeto C.A.P.I. | Transição de carreira para mulheres acima dos 30</title>
-<meta name="description" content="Programa on-line de 30 dias que une Psicologia e planejamento financeiro para mulheres acima dos 30 que querem mudar de carreira com segurança. Turmas todo dia 1º, com um ano de encontros em grupo.">
+<meta name="description" content="Programa on-line de 30 dias que une Psicologia e planejamento financeiro para mulheres acima dos 30 que querem mudar de carreira com segurança. Primeira turma em abril de 2027.">
 <meta name="theme-color" content="#0D0A0B">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
@@ -317,25 +317,30 @@ b,strong{font-weight:650}
 }
 
 /* investimento */
-.oferta{display:grid;gap:34px;margin-top:48px;align-items:start}
-.preco{background:var(--preto);color:#fff;border-radius:30px;padding:36px 24px 30px;position:relative;overflow:hidden;isolation:isolate}
-.preco::after{content:"";position:absolute;inset:0;background-image:var(--grao);opacity:.07;z-index:-1}
-.preco .rot{font-size:1rem;color:var(--cr-75)}
-.preco .valor{display:flex;align-items:baseline;gap:10px;margin-top:14px;flex-wrap:wrap}
-.preco .valor span{font:800 1.4rem/1 var(--display);text-transform:uppercase}
-.preco .valor b{font:800 clamp(3.8rem,15vw,6rem)/.9 var(--display);letter-spacing:-.04em;color:#fff}
-.preco .total{margin-top:12px;color:var(--cr-75)}
-.preco .btn{width:100%;margin-top:30px;font-size:1.05rem;min-height:60px}
-.inclui h3{font-size:1.35rem}
-.inclui ul{list-style:none;margin:18px 0 0;padding:0}
-.inclui li{display:grid;grid-template-columns:32px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
-.inclui li:last-child{border:0}
-.inclui li svg{width:24px;height:20px;margin-top:3px;color:var(--coral);fill:currentColor}
-.inclui li b{display:block;font-weight:700;color:var(--ink)}
-.inclui li span{color:var(--muted);font-size:.95rem}
-.indica{margin-top:26px;border-radius:var(--r);background:transparent;border:1.5px solid var(--coral);padding:24px 24px 26px}
-.indica h3{font-size:1.25rem}
-.indica p{margin-top:8px;color:var(--ink);font-size:.97rem}
+.modalidades{display:grid;gap:22px;margin-top:48px;align-items:stretch}
+.plano{display:flex;flex-direction:column;background:var(--preto);color:#fff;border-radius:30px;padding:34px 24px 28px;position:relative;overflow:hidden;isolation:isolate}
+.plano::after{content:"";position:absolute;inset:0;background-image:var(--grao);opacity:.07;z-index:-1}
+.plano h3{font-size:1.45rem;line-height:1.15;color:#fff}
+.plano .sub{margin-top:8px;color:var(--cr-75);font-size:.98rem}
+.plano .valor{display:flex;align-items:baseline;gap:10px;margin-top:22px;flex-wrap:wrap}
+.plano .valor span{font:800 1.3rem/1 var(--display);text-transform:uppercase}
+.plano .valor b{font:800 clamp(3.2rem,12vw,4.6rem)/.9 var(--display);letter-spacing:-.04em;color:#fff}
+.plano .total{margin-top:10px;color:var(--cr-75)}
+.plano h4{margin-top:26px;font-size:1rem;color:#fff}
+.plano ul{list-style:none;margin:10px 0 0;padding:0}
+.plano li{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:13px 0;border-bottom:1px solid var(--line-c)}
+.plano li:last-child{border:0}
+.plano li svg{width:22px;height:18px;margin-top:3px;color:var(--coral);fill:currentColor}
+.plano li b{display:block;font-weight:700;color:#fff}
+.plano li span{color:var(--cr-75);font-size:.94rem}
+.plano .btn{width:100%;margin-top:auto;font-size:1.02rem;min-height:60px;justify-content:center;text-align:center}
+.plano ul+.btn{margin-top:26px}
+.planos-nota{margin-top:22px;max-width:52rem;color:var(--muted);font-size:.9rem}
+.planos-nota p+p{margin-top:6px}
+.ast{font-size:.6em;margin-left:2px;vertical-align:super}
+.nota-ast{display:block;margin-top:8px;color:var(--muted);font-size:.84rem}
+/* no computador os dois cartões alinham o preço na mesma altura (o subtítulo do segundo tem duas linhas) */
+@media (min-width:860px){.modalidades{grid-template-columns:1fr 1fr;gap:26px}.plano{padding:44px 38px 36px}.plano h3{min-height:2.3em}.plano .sub{min-height:3.1em}}
 @media (min-width:960px){.oferta{grid-template-columns:5fr 6fr;gap:72px}.preco{position:sticky;top:calc(var(--hh) + 30px);padding:48px 42px 38px}}
 
 /* faq */
@@ -441,7 +446,7 @@ b,strong{font-weight:650}
 
 <div class="fitas" aria-hidden="true">
   <div class="fita fita--1"><div class="trilho"><div class="grupo"><span>Comportamento</span><i></i><span>Atitude</span><i></i><span>Planejamento</span><i></i><span>Investimento</span><i></i><span>Comportamento</span><i></i><span>Atitude</span><i></i><span>Planejamento</span><i></i><span>Investimento</span><i></i></div><div class="grupo"><span>Comportamento</span><i></i><span>Atitude</span><i></i><span>Planejamento</span><i></i><span>Investimento</span><i></i><span>Comportamento</span><i></i><span>Atitude</span><i></i><span>Planejamento</span><i></i><span>Investimento</span><i></i></div></div></div>
-  <div class="fita fita--2"><div class="trilho"><div class="grupo"><span>30 dias</span><i></i><span>Um módulo por dia</span><i></i><span>Psicologia e dinheiro juntos</span><i></i><span>12 encontros em grupo</span><i></i><span>Seu plano de transição</span><i></i></div><div class="grupo"><span>30 dias</span><i></i><span>Um módulo por dia</span><i></i><span>Psicologia e dinheiro juntos</span><i></i><span>12 encontros em grupo</span><i></i><span>Seu plano de transição</span><i></i></div></div></div>
+  <div class="fita fita--2"><div class="trilho"><div class="grupo"><span>30 dias</span><i></i><span>Um módulo por dia</span><i></i><span>Psicologia e dinheiro juntos</span><i></i><span>100% on-line</span><i></i><span>Seu plano de transição</span><i></i></div><div class="grupo"><span>30 dias</span><i></i><span>Um módulo por dia</span><i></i><span>Psicologia e dinheiro juntos</span><i></i><span>100% on-line</span><i></i><span>Seu plano de transição</span><i></i></div></div></div>
 </div>
 
 <section class="sec dores" aria-labelledby="t-dores" style="padding-top:clamp(40px,6vw,80px)">
@@ -451,7 +456,6 @@ b,strong{font-weight:650}
     <div class="dores-cab">
       <p class="rv d1">Ouvimos mulheres que já trocaram de carreira e especialistas em Psicologia e Psicologia Financeira. O que trava quase nunca é currículo ou falta de vaga: é o medo da instabilidade financeira somado à insegurança emocional dessa fase da vida.</p>
       <div class="dores-foto rv d2"><img src="/assets/img/escada-inicio-s.webp" srcset="/assets/img/escada-inicio-s.webp 520w, /assets/img/escada-inicio.webp 900w" sizes="(min-width: 960px) 460px, 90vw" width="520" height="506" alt="Mulher diante de uma escada longa, olhando para cima" loading="lazy" decoding="async"></div>
-      <p class="citacao-persona rv"><q>Quero mudar de carreira com segurança, sem colocar em risco o sustento da minha família.</q><small>Mariana, 38 anos, gerente administrativa em Uberlândia. Persona construída a partir da pesquisa.</small></p>
     </div>
     <div class="dores-lista">
       <article class="dor">
@@ -545,10 +549,10 @@ b,strong{font-weight:650}
         <li class="passo rv"><span class="n">01</span><div><h3>A turma começa todo dia 1º</h3><p>As turmas abrem uma vez por mês e começam juntas. No primeiro dia você já entra na comunidade da sua turma no WhatsApp, com mulheres vivendo o mesmo momento que você.</p></div></li>
         <li class="passo rv"><span class="n">02</span><div><h3>Um módulo novo a cada 24 horas</h3><p>Cada módulo traz um vídeo curto, um material de apoio e uma tarefa prática para fazer até o dia seguinte. O intervalo existe para dar tempo de pensar, sem atropelar a sua rotina.</p></div></li>
         <li class="passo rv"><span class="n">03</span><div><h3>Seu plano vai tomando forma</h3><p>As respostas de cada tarefa ficam guardadas e vão montando o seu Plano Individual de Transição de Carreira, que fica pronto no último módulo para você revisar e levar com você.</p></div></li>
-        <li class="passo rv"><span class="n">04</span><div><h3>Um ano de encontros em grupo</h3><p>Com o plano pronto, você recebe 12 créditos para encontros semanais em grupos fechados de até 20 mulheres, conduzidos pela nossa equipe. Você escolhe as datas conforme a sua necessidade.</p></div></li>
+        <li class="passo rv"><span class="n">04</span><div><h3>Um ano de encontros em grupo<sup class="ast">*</sup></h3><p>Com o plano pronto, você recebe 12 créditos para encontros on-line semanais em grupos fechados de até 20 mulheres, conduzidos pelas sócias do C.A.P.I. Você escolhe as datas conforme a sua necessidade.</p><small class="nota-ast">*Os encontros em grupo fazem parte do C.A.P.I. de Mãos Dadas.</small></div></li>
       </ol>
       <div class="celular rv d1">
-        <div class="moldura"><img src="/assets/img/app-celular-v4.webp" width="390" height="800" alt="Tela da área da aluna no celular, com o módulo do dia e o progresso da jornada" loading="lazy" decoding="async"></div>
+        <div class="moldura"><img src="/assets/img/app-celular-v5.webp" width="390" height="800" alt="Tela da área da aluna no celular, com o módulo do dia e o progresso da jornada" loading="lazy" decoding="async"></div>
         <a class="btn-line" href="/app/">Conhecer a área da aluna</a>
       </div>
     </div>
@@ -569,7 +573,7 @@ b,strong{font-weight:650}
     <div class="base-grid">
       <article class="base-card rv"><span class="k" aria-hidden="true">01</span><h3>Terapia Cognitivo-Comportamental</h3><p>Ajuda a perceber os pensamentos automáticos, como “não sou capaz” ou “é tarde demais”, e a examinar se eles batem com a realidade antes de decidir.</p><p class="ref">Beck, Leahy, Dattilio e Freeman</p></article>
       <article class="base-card rv d1"><span class="k" aria-hidden="true">02</span><h3>Psicologia Financeira</h3><p>Olha para o que está por trás do dinheiro: hábitos, crenças de infância e decisões tomadas no impulso. Com isso, o orçamento deixa de ser só número.</p><p class="ref">Vera Rita de Mello Ferreira, Kahneman e Housel</p></article>
-      <article class="base-card rv d2"><span class="k" aria-hidden="true">03</span><h3>Acompanhamento depois do plano</h3><p>Os primeiros meses da mudança são os mais delicados, porque é quando bate a vontade de voltar ao conhecido. Por isso o programa continua por um ano.</p><p class="ref">Prochaska, Norcross e DiClemente</p></article>
+      <article class="base-card rv d2"><span class="k" aria-hidden="true">03</span><h3>Acompanhamento depois do plano</h3><p>Os primeiros meses da mudança são os mais delicados, porque é quando bate a vontade de voltar ao conhecido. Por isso o acesso aos conteúdos vale por um ano, e o C.A.P.I. de Mãos Dadas oferece encontros em grupo durante esse tempo.</p><p class="ref">Prochaska, Norcross e DiClemente</p></article>
     </div>
   </div>
 </section>
@@ -596,10 +600,10 @@ b,strong{font-weight:650}
 
 <section class="sec equipe" id="quem-somos" aria-labelledby="t-eq">
   <div class="equipe-hero">
-    <div class="equipe-foto"><picture><source media="(min-width: 760px)" srcset="/assets/img/equipe-fundo-d-v4.webp"><img src="/assets/img/equipe-fundo-m-v4.webp" width="900" height="542" alt="As cinco autoras do Projeto C.A.P.I. abraçadas, sorrindo" loading="lazy" decoding="async" data-zoom></picture></div>
+    <div class="equipe-foto"><picture><source media="(min-width: 760px)" srcset="/assets/img/equipe-fundo-d-v4.webp"><img src="/assets/img/equipe-fundo-m-v4.webp" width="900" height="542" alt="As cinco criadoras do C.A.P.I. abraçadas, sorrindo" loading="lazy" decoding="async" data-zoom></picture></div>
     <div class="equipe-txt">
       <h2 id="t-eq" class="rv">Quem criou o <b>C.A.P.I.</b></h2>
-      <p class="rv d1">Somos cinco mulheres formandas em Psicologia pela ESAMC Uberlândia, e cada uma de nós está vivendo a própria transição de carreira. O projeto nasceu dessa experiência e da escuta de outras mulheres que passaram pelo mesmo caminho.</p>
+      <p class="rv d1">Somos cinco mulheres que escolheram a Psicologia como nova carreira, e cada uma de nós está vivendo a própria transição. O projeto nasceu dessa experiência e da escuta de outras mulheres que passaram pelo mesmo caminho.</p>
     </div>
   </div>
   <div class="wrap">
@@ -616,28 +620,29 @@ b,strong{font-weight:650}
 <section class="sec" id="investimento" aria-labelledby="t-inv">
   <div class="wrap">
     <h2 id="t-inv" class="rv">Seu <em>investimento</em></h2>
-    <div class="oferta">
-      <div class="preco rv">
-        <p class="rot">Programa completo, com um ano de acompanhamento</p>
-        <p class="valor"><span>12x de</span><b>R$&nbsp;69,90</b></p>
-        <p class="total">R$ 838,80 à vista</p>
-        <a class="btn" href="/app/?matricula=1" data-cta="oferta">Quero participar <svg aria-hidden="true"><use href="#seta"/></svg></a>
-      </div>
-      <div class="inclui">
-        <h3 class="rv">O que está incluído</h3>
-        <ul>
-          <li class="rv"><svg aria-hidden="true"><use href="#degraus"/></svg><div><b>30 módulos diários</b><span>Vídeo, material complementar e tarefa prática, liberados a cada 24 horas.</span></div></li>
-          <li class="rv"><svg aria-hidden="true"><use href="#degraus"/></svg><div><b>Ferramentas e planilhas</b><span>Registro de pensamentos, análise de custo e benefício, orçamento e cálculo de reserva.</span></div></li>
-          <li class="rv"><svg aria-hidden="true"><use href="#degraus"/></svg><div><b>Plano Individual de Transição de Carreira</b><span>Montado a partir das suas próprias respostas, pronto para revisar e imprimir.</span></div></li>
-          <li class="rv"><svg aria-hidden="true"><use href="#degraus"/></svg><div><b>Comunidade da turma no WhatsApp</b><span>Apoio entre mulheres que estão no mesmo momento, durante os 30 dias.</span></div></li>
-          <li class="rv"><svg aria-hidden="true"><use href="#degraus"/></svg><div><b>12 créditos de encontros em grupo</b><span>Grupos fechados de até 20 participantes, para usar quando quiser ao longo de um ano.</span></div></li>
-          <li class="rv"><svg aria-hidden="true"><use href="#degraus"/></svg><div><b>Acesso aos módulos durante o acompanhamento</b><span>Para rever qualquer aula enquanto coloca o plano em prática.</span></div></li>
-        </ul>
-        <div class="indica rv">
-          <h3>Indicou, ganhou</h3>
-          <p>Cada amiga que entrar por sua indicação vale créditos extras de encontros. E se você contar publicamente como foi a sua jornada, ganha 50% de desconto para presentear uma amiga.</p>
-        </div>
-      </div>
+    <div class="modalidades">
+      <article class="plano rv">
+        <h3>Programa C.A.P.I.</h3>
+        <p class="sub">A jornada completa de 30 módulos</p>
+        <p class="valor"><span>12x de</span><b>R$&nbsp;49,90</b></p>
+        <p class="total">R$ 598,80 à vista</p>
+        <h4>O que está incluído</h4>
+        <ul><li><svg aria-hidden="true"><use href="#degraus"/></svg><div><b>30 módulos diários</b><span>Vídeo, material complementar e tarefa prática, liberados a cada 24 horas.</span></div></li><li><svg aria-hidden="true"><use href="#degraus"/></svg><div><b>Ferramentas e planilhas</b><span>Registro de pensamentos, análise de custo e benefício, orçamento e cálculo de reserva.</span></div></li><li><svg aria-hidden="true"><use href="#degraus"/></svg><div><b>Plano Individual de Transição de Carreira</b><span>Montado a partir das suas próprias respostas, pronto para revisar e imprimir.</span></div></li><li><svg aria-hidden="true"><use href="#degraus"/></svg><div><b>Comunidade da turma no WhatsApp</b><span>Apoio entre mulheres que estão no mesmo momento, durante os 30 dias.</span></div></li><li><svg aria-hidden="true"><use href="#degraus"/></svg><div><b>Acesso aos conteúdos por 1 ano</b><span>Para rever qualquer módulo enquanto coloca o plano em prática.</span></div></li></ul>
+        <a class="btn" href="/app/?matricula=1" data-cta="oferta">Quero o Programa C.A.P.I. <svg aria-hidden="true"><use href="#seta"/></svg></a>
+      </article>
+      <article class="plano rv d1">
+        <h3>Programa C.A.P.I. + C.A.P.I. de Mãos Dadas</h3>
+        <p class="sub">A jornada completa e um ano de encontros em grupo com psicólogas</p>
+        <p class="valor"><span>12x de</span><b>R$&nbsp;89,90</b></p>
+        <p class="total">R$ 1.078,80 à vista</p>
+        <h4>O que está incluído</h4>
+        <ul><li><svg aria-hidden="true"><use href="#degraus"/></svg><div><b>Tudo o que está no Programa C.A.P.I.</b><span>Os 30 módulos, as ferramentas, o plano individual, a comunidade e o acesso por 1 ano.</span></div></li><li><svg aria-hidden="true"><use href="#degraus"/></svg><div><b>12 créditos de encontros em grupo do C.A.P.I. de Mãos Dadas</b><span>Encontros on-line em grupos fechados de até 20 participantes, conduzidos por psicólogas, para usar quando quiser ao longo de um ano após concluir os 30 módulos.</span></div></li></ul>
+        <a class="btn" href="/app/?matricula=1&amp;plano=maos-dadas" data-cta="oferta-maos-dadas">Quero o Programa + Mãos Dadas <svg aria-hidden="true"><use href="#seta"/></svg></a>
+      </article>
+    </div>
+    <div class="planos-nota rv">
+      <p>Já concluiu o Programa C.A.P.I.? O C.A.P.I. de Mãos Dadas também pode ser contratado separadamente: 12 créditos por 12x de R$ 49,90 (R$ 598,80 à vista) ou créditos individuais de R$ 59,90.</p>
+      <p>Prazo de arrependimento de 7 dias, conforme o Código de Defesa do Consumidor.</p>
     </div>
   </div>
 </section>
@@ -647,12 +652,12 @@ b,strong{font-weight:650}
     <h2 id="t-faq" class="rv">Dúvidas <em>frequentes</em></h2>
     <div class="faq-list">
       <details><summary>O C.A.P.I. é terapia?<i aria-hidden="true"></i></summary><p>Não. O programa tem caráter educativo e de desenvolvimento profissional, com base científica na Psicologia, mas não substitui a psicoterapia individual. Quando alguma demanda vai além do que o programa oferece, a equipe acolhe, explica os limites e orienta a busca pela rede de apoio.</p></details>
-      <details><summary>Para quem é o programa?<i aria-hidden="true"></i></summary><p>Para mulheres acima dos 30 anos que estão pensando em mudar de carreira, já começaram e querem se organizar, ou precisaram recomeçar. A pesquisa que deu origem ao projeto foi feita com esse público.</p></details>
+      <details><summary>Para quem é o programa?<i aria-hidden="true"></i></summary><p>Para mulheres acima dos 30 anos que estão pensando em mudar de carreira, já começaram e querem se organizar, ou precisaram recomeçar. O programa foi construído a partir de uma pesquisa com esse público.</p></details>
       <details><summary>Quanto tempo preciso por dia?<i aria-hidden="true"></i></summary><p>Cada módulo tem um vídeo curto, um material de apoio e uma tarefa prática. O programa foi pensado para caber numa rotina com trabalho, casa e filhos, e você pode fazer no horário que for melhor para você.</p></details>
-      <details><summary>Quando começa a próxima turma?<i aria-hidden="true"></i></summary><p>As turmas começam todo dia 1º de cada mês. A próxima abre em <span data-turma>1º de dezembro</span>. A partir daí, um módulo novo é liberado a cada 24 horas.</p></details>
-      <details><summary>E se eu perder um dia?<i aria-hidden="true"></i></summary><p>Os módulos liberados continuam disponíveis. O próximo só abre 24 horas depois que você concluir o anterior, então ninguém fica para trás, e você segue no seu ritmo.</p></details>
-      <details><summary>Como funcionam os encontros em grupo?<i aria-hidden="true"></i></summary><p>São encontros semanais, em grupos fechados de até 20 participantes, conduzidos em rodízio pela equipe. A maior parte acontece on-line, e há um horário por semana na sala do projeto em Uberlândia. Cada encontro usa um crédito: você tem 12 para usar ao longo de um ano e pode comprar créditos avulsos se quiser continuar.</p></details>
-      <details><summary>Onde o programa acontece?<i aria-hidden="true"></i></summary><p>Os módulos e a comunidade são on-line, então qualquer mulher do Brasil pode participar. A primeira fase começa por Uberlândia e pelo Triângulo Mineiro, onde a equipe mora.</p></details>
+      <details><summary>Quando começa a primeira turma?<i aria-hidden="true"></i></summary><p>A primeira turma começa em 1º de abril de 2027. As turmas começam sempre no dia 1º do mês e, a partir daí, um módulo novo é liberado a cada 24 horas.</p></details>
+      <details><summary>E se eu perder um dia?<i aria-hidden="true"></i></summary><p>A jornada foi planejada para ser feita em 30 dias, com um módulo por dia. Cada módulo só é liberado 24 horas depois que você conclui o anterior, por isso não é possível fazer dois módulos no mesmo dia. Se você perder um dia, a sua jornada termina um dia depois. Os módulos já liberados continuam disponíveis para você rever durante um ano. Por isso, vale reservar um horário fixo no seu dia para a jornada.</p></details>
+      <details><summary>Como funcionam os encontros em grupo?<i aria-hidden="true"></i></summary><p>Os encontros em grupo fazem parte do C.A.P.I. de Mãos Dadas. São encontros semanais e on-line, em grupos fechados de até 20 participantes, conduzidos pelas sócias do C.A.P.I. Cada encontro usa um crédito: são 12 créditos para usar ao longo de um ano, e é possível comprar créditos avulsos para continuar.</p></details>
+      <details><summary>Onde o programa acontece?<i aria-hidden="true"></i></summary><p>O C.A.P.I. é 100% on-line. Os módulos, a comunidade da turma e os encontros em grupo acontecem pela internet, então qualquer mulher do Brasil pode participar.</p></details>
       <details><summary>O que acontece com as minhas respostas?<i aria-hidden="true"></i></summary><p>Elas são suas. Ficam guardadas para montar o seu plano e não aparecem para outras participantes. A equipe só vê números gerais e sem identificação, como determina a Lei Geral de Proteção de Dados.</p></details>
     </div>
   </div>
@@ -661,8 +666,8 @@ b,strong{font-weight:650}
 <section class="final escuro" aria-labelledby="t-final">
   <div class="final-media"><img src="/assets/img/escada-turma-s.webp" srcset="/assets/img/escada-turma-s.webp 520w, /assets/img/escada-turma.webp 900w" sizes="(min-width: 960px) 56vw, 100vw" width="900" height="876" alt="Grupo de mulheres subindo uma escada juntas" loading="lazy" decoding="async"></div>
   <div class="wrap">
-    <h2 id="t-final" class="rv"><span class="l">Próxima turma:</span> <em class="l" data-turma>1º de dezembro</em></h2>
-    <p class="rv d1">Trinta dias para organizar a cabeça e o dinheiro, e um ano de companhia para colocar o plano em prática.</p>
+    <h2 id="t-final" class="rv"><span class="l">Primeira turma:</span> <em class="l">1º de abril de 2027</em></h2>
+    <p class="rv d1">Trinta dias para organizar a cabeça e o dinheiro, e um ano de acesso para rever tudo enquanto coloca o plano em prática.</p>
     <div class="btns rv d2"><a class="btn" href="#investimento">Quero participar <svg aria-hidden="true"><use href="#seta"/></svg></a><a class="btn-glass" href="/app/">Área da aluna</a></div>
   </div>
 </section>
@@ -678,12 +683,12 @@ b,strong{font-weight:650}
       <div><h3>Redes</h3><ul><li><a href="#" rel="nofollow">Instagram</a></li><li><a href="#" rel="nofollow">TikTok</a></li><li><a href="#" rel="nofollow">LinkedIn</a></li></ul></div></div>
     </div>
     <p class="sos">Se você estiver passando por um momento de sofrimento intenso, ligue <b>188</b> (CVV), gratuito e 24 horas. Em emergência, ligue <b>192</b>.</p>
-    <div class="rod-fim"><span>Projeto de Graduação em Psicologia, ESAMC Uberlândia, 2026.</span><span>Andréa Alves Rosa, Jessika Franco, Kerley Souza, Priscila Arantes e Thaís Kehdi Simão</span></div>
+    <div class="rod-fim"><span>Andréa Alves Rosa, Jessika Franco, Kerley Souza, Priscila Arantes e Thaís Kehdi Simão</span></div>
   </div>
 </footer>
 
-<div class="barra" aria-hidden="true"><div><small>Programa completo</small><b>12x R$ 69,90</b></div><a class="btn" href="#investimento" tabindex="-1">Quero participar</a></div>
+<div class="barra" aria-hidden="true"><div><small>Primeira turma</small><b>Abril de 2027</b></div><a class="btn" href="#investimento" tabindex="-1">Quero participar</a></div>
 
-<script src="/assets/site-v5.js" defer></script>
+<script src="/assets/site-v6.js" defer></script>
 </body>
 </html>

@@ -3,12 +3,7 @@
   var d = document, w = window;
   var calmo = w.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* data da próxima turma: sempre o dia 1º do mês seguinte */
-  var meses = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
-  var hoje = new Date();
-  var prox = new Date(hoje.getFullYear(), hoje.getMonth() + 1, 1);
-  var txtTurma = '1º de ' + meses[prox.getMonth()];
-  d.querySelectorAll('[data-turma]').forEach(function (el) { el.textContent = txtTurma; });
+  /* a data da primeira turma (1º de abril de 2027) está escrita no HTML */
 
   /* cabeçalho */
   var top = d.getElementById('top');

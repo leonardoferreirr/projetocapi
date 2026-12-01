@@ -34,7 +34,7 @@
   function dkey(d) { d = d || new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
   function novo(nome, email) {
     var hoje = new Date();
-    return { v: 1, user: { nome: nome, email: email || '' }, turma: MESES[hoje.getMonth()] + ' de ' + hoje.getFullYear(), done: {}, ans: {}, notas: {}, ck: {}, creditos: 12, agenda: [], lib: {}, dias: true, abaV: {} };
+    return { v: 1, user: { nome: nome, email: email || '' }, turma: 'abril de 2027', done: {}, ans: {}, notas: {}, ck: {}, creditos: 12, agenda: [], lib: {}, dias: true, abaV: {} };
   }
   function demo() {
     var s = novo('Jéssika Louzada', 'jessika@exemplo.com'), agora = Date.now();
@@ -269,7 +269,7 @@
   /* ---------- encontros ---------- */
   function slots() {
     var out = [], base = new Date(); base.setHours(0, 0, 0, 0);
-    var mod = [[2, 19, 30, 'On-line'], [4, 19, 30, 'Presencial, sala em Uberlândia'], [6, 10, 0, 'On-line']], k = 0;
+    var mod = [[2, 19, 30, 'On-line'], [4, 19, 30, 'On-line'], [6, 10, 0, 'On-line']], k = 0;
     for (var dia = 1; dia <= 42; dia++) {
       var d = new Date(base); d.setDate(base.getDate() + dia);
       mod.forEach(function (h) {
@@ -298,11 +298,10 @@
     meus.forEach(function (a) { ids[a.id] = 1; });
     var livres = slots().filter(function (s) { return !ids[s.id]; }).slice(0, 9), fim = feitos() === 30;
     var blocos = ''; for (var i = 0; i < 12; i++) blocos += '<i class="' + (i < S.creditos ? '' : 'u') + '"></i>';
-    return '<div style="padding-top:26px"><h1>Encontros em grupo</h1><p class="mut" style="margin-top:8px;max-width:40rem">Depois de montar o plano, você não precisa colocá-lo em prática sozinha. Os encontros acontecem toda semana, em grupos fechados de até 20 mulheres, e servem para tirar dúvidas, revisar o plano e ajustar a rota.</p></div>' +
+    return '<div style="padding-top:26px"><h1>Encontros em grupo</h1><p class="mut" style="margin-top:8px;max-width:40rem">Os encontros em grupo fazem parte do C.A.P.I. de Mãos Dadas. Depois de montar o plano, você não precisa colocá-lo em prática sozinha: os encontros são on-line, toda semana, em grupos fechados de até 20 mulheres, conduzidos pelas sócias do C.A.P.I., e servem para tirar dúvidas, revisar o plano e ajustar a rota.</p></div>' +
       '<div class="bloco grade2" style="align-items:start"><div>' + (meus.length ? '<h2 style="margin-bottom:12px">Seus encontros</h2>' + meus.map(function (s) { return linhaSlot(s, true); }).join('') + '<div style="height:24px"></div>' : '') +
       '<h2 style="margin-bottom:12px">Próximas datas</h2>' + livres.map(function (s) { return linhaSlot(s, false); }).join('') + '<p class="fra pq" style="margin-top:12px">Cancelando com mais de 24 horas de antecedência, o crédito volta para você.</p></div>' +
-      '<div><div class="card"><h2 style="font-size:1rem;color:var(--mut);font-weight:500">Seus créditos</h2><div class="cred" style="margin-top:8px"><b>' + S.creditos + '</b><span class="mut" style="padding-bottom:6px">de 12, válidos por um ano</span></div><div class="cred-blocos" aria-hidden="true">' + blocos + '</div><p class="mut pq" style="margin-top:14px">Um crédito vale um encontro. Se quiser continuar depois, dá para comprar créditos avulsos.</p></div>' +
-      '<div class="card" style="margin-top:14px"><h2 style="font-size:1.1rem">Indicou, ganhou</h2><p class="mut pq" style="margin-top:6px">Cada amiga que entrar por sua indicação vale créditos extras. Contando a sua história publicamente, você ganha 50% de desconto para presentear uma amiga.</p><div class="btns" style="margin-top:14px"><button class="btn sec pq2" data-a="indica">' + ic('pres') + 'Copiar meu link de indicação</button></div></div></div></div>';
+      '<div><div class="card"><h2 style="font-size:1rem;color:var(--mut);font-weight:500">Seus créditos</h2><div class="cred" style="margin-top:8px"><b>' + S.creditos + '</b><span class="mut" style="padding-bottom:6px">de 12, válidos por um ano</span></div><div class="cred-blocos" aria-hidden="true">' + blocos + '</div><p class="mut pq" style="margin-top:14px">Um crédito vale um encontro. Se quiser continuar depois, dá para comprar créditos avulsos.</p></div>' + '</div></div>';
   }
 
   /* ---------- bem-estar ---------- */
