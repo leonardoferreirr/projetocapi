@@ -5,7 +5,7 @@
   var KEY = 'capi.aluna.v1', H24 = 864e5;
 
   /* troque aqui quando o vídeo gravado da aula chegar (mp4 próprio ou link do YouTube) */
-  var VIDEOS = { 1: '/assets/video/aula-01.mp4' };
+  var VIDEOS = { 1: '/assets/video/boas-vindas.mp4' };
   var MATERIAIS = { 1: '/assets/materiais/guia-da-jornada-capi.pdf' };
   var LINK_GRUPO = ''; /* link do grupo da turma no WhatsApp */
 
@@ -389,7 +389,7 @@
       var pl = $('#player'), n = +pl.dataset.n, src = VIDEOS[n];
       if (src) pl.classList.add('tocando');
       if (src && /youtu/.test(src)) pl.insertAdjacentHTML('beforeend', '<iframe src="' + src + '" title="Vídeo do módulo ' + n + '" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>');
-      else if (src) pl.insertAdjacentHTML('beforeend', '<video src="' + src + '" controls autoplay playsinline preload="auto"><track kind="captions" srclang="pt-BR" label="Português" src="/assets/video/aula-01.vtt"></video>');
+      else if (src) pl.insertAdjacentHTML('beforeend', '<video src="' + src + '" controls autoplay playsinline preload="auto"><track kind="captions" srclang="pt-BR" label="Português" src="' + src.replace(/\.mp4$/, '.vtt') + '"></video>');
       else pl.insertAdjacentHTML('beforeend', '<div class="sem"><div><b>O vídeo deste módulo chega em breve</b><p>O roteiro e a tarefa do módulo já estão nas abas abaixo.</p></div></div>');
     }
     else if (a === 'concluir') {
