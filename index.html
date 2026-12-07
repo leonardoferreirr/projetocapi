@@ -14,17 +14,19 @@
 <meta property="og:locale" content="pt_BR">
 <link rel="preload" href="/assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/poppins-light.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/poppins-medium.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/jakarta-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="/assets/img/hero-m.webp" imagesrcset="/assets/img/hero-s.webp 480w, /assets/img/hero-m.webp 720w, /assets/img/hero-d.webp 1240w" imagesizes="(min-width: 960px) 60vw, 100vw" fetchpriority="high">
 <script>document.documentElement.className='js'</script>
 <style>
-@font-face{font-family:'ArchivoCAPI';src:url('/assets/fonts/archivo-var.woff2') format('woff2');font-weight:600 900;font-display:optional}
-@font-face{font-family:'ArchivoFB';src:local('Arial Bold'),local('Arial-BoldMT');font-weight:600 900;size-adjust:86%}
-@font-face{font-family:'PoppinsCAPI';src:url('/assets/fonts/poppins-light.woff2') format('woff2');font-weight:300;font-display:optional}
-@font-face{font-family:'PoppinsCAPI';src:url('/assets/fonts/poppins-medium.woff2') format('woff2');font-weight:500;font-display:optional}
-@font-face{font-family:'PoppinsFB';src:local('Arial'),local('Helvetica Neue');size-adjust:113%}
-@font-face{font-family:'Jakarta';src:url('/assets/fonts/jakarta-var.woff2') format('woff2');font-weight:200 800;font-display:optional}
-@font-face{font-family:'JakartaFB';src:local('Arial'),local('Helvetica Neue'),local('Liberation Sans');size-adjust:105%}
+@font-face{font-family:'ArchivoCAPI';src:url('/assets/fonts/archivo-var.woff2') format('woff2');font-weight:600 900;font-display:swap}
+@font-face{font-family:'ArchivoFB';src:local('Arial Bold'),local('Arial-BoldMT'),local('Roboto Bold');font-weight:600 900;size-adjust:88%;ascent-override:100%;descent-override:24%;line-gap-override:0%}
+@font-face{font-family:'PoppinsCAPI';src:url('/assets/fonts/poppins-light.woff2') format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:'PoppinsCAPI';src:url('/assets/fonts/poppins-medium.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'PoppinsFB';src:local('Arial'),local('ArialMT'),local('Roboto'),local('Helvetica Neue'),local('Liberation Sans');font-weight:300;size-adjust:111.6%;ascent-override:94.1%;descent-override:31.4%;line-gap-override:9%}
+@font-face{font-family:'PoppinsFB';src:local('Arial'),local('ArialMT'),local('Roboto'),local('Helvetica Neue'),local('Liberation Sans');font-weight:500;size-adjust:113.3%;ascent-override:92.7%;descent-override:30.9%;line-gap-override:8.8%}
+@font-face{font-family:'Jakarta';src:url('/assets/fonts/jakarta-var.woff2') format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:'JakartaFB';src:local('Arial'),local('ArialMT'),local('Roboto'),local('Helvetica Neue'),local('Liberation Sans');size-adjust:105%;ascent-override:98.9%;descent-override:21.1%;line-gap-override:0%}
 :root{
   --coral:#CC4452;--coral-600:#B53A47;--creme-2:#FFF1CC;--vinho:#723147;--vinho-900:#3A1522;
   --creme:#F8E5AD;--preto:#723147;--preto-2:#5A2438;--preto-3:#3F1827;

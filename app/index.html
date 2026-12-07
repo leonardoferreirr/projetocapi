@@ -10,15 +10,17 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <script>try{document.documentElement.dataset.tema=localStorage.getItem('capi.tema')||'claro'}catch(e){document.documentElement.dataset.tema='claro'}</script>
 <link rel="preload" href="/assets/fonts/poppins-light.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/poppins-medium.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/jakarta-var.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:'ArchivoCAPI';src:url('/assets/fonts/archivo-var.woff2') format('woff2');font-weight:600 900;font-display:optional}
-@font-face{font-family:'ArchivoFB';src:local('Arial Bold'),local('Arial-BoldMT');font-weight:600 900;size-adjust:86%}
-@font-face{font-family:'PoppinsCAPI';src:url('/assets/fonts/poppins-light.woff2') format('woff2');font-weight:300;font-display:optional}
-@font-face{font-family:'PoppinsCAPI';src:url('/assets/fonts/poppins-medium.woff2') format('woff2');font-weight:500;font-display:optional}
-@font-face{font-family:'PoppinsFB';src:local('Arial'),local('Helvetica Neue');size-adjust:113%}
-@font-face{font-family:'Jakarta';src:url('/assets/fonts/jakarta-var.woff2') format('woff2');font-weight:200 800;font-display:optional}
-@font-face{font-family:'JakartaFB';src:local('Arial'),local('Helvetica Neue'),local('Liberation Sans');size-adjust:105%}
+@font-face{font-family:'ArchivoCAPI';src:url('/assets/fonts/archivo-var.woff2') format('woff2');font-weight:600 900;font-display:swap}
+@font-face{font-family:'ArchivoFB';src:local('Arial Bold'),local('Arial-BoldMT'),local('Roboto Bold');font-weight:600 900;size-adjust:88%;ascent-override:100%;descent-override:24%;line-gap-override:0%}
+@font-face{font-family:'PoppinsCAPI';src:url('/assets/fonts/poppins-light.woff2') format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:'PoppinsCAPI';src:url('/assets/fonts/poppins-medium.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'PoppinsFB';src:local('Arial'),local('ArialMT'),local('Roboto'),local('Helvetica Neue'),local('Liberation Sans');font-weight:300;size-adjust:111.6%;ascent-override:94.1%;descent-override:31.4%;line-gap-override:9%}
+@font-face{font-family:'PoppinsFB';src:local('Arial'),local('ArialMT'),local('Roboto'),local('Helvetica Neue'),local('Liberation Sans');font-weight:500;size-adjust:113.3%;ascent-override:92.7%;descent-override:30.9%;line-gap-override:8.8%}
+@font-face{font-family:'Jakarta';src:url('/assets/fonts/jakarta-var.woff2') format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:'JakartaFB';src:local('Arial'),local('ArialMT'),local('Roboto'),local('Helvetica Neue'),local('Liberation Sans');size-adjust:105%;ascent-override:98.9%;descent-override:21.1%;line-gap-override:0%}
 :root,[data-tema=claro]{
   --coral:#CC4452;--coral-600:#B53A47;--coral-t:#B53A47;--bordo:#723147;--creme:#F8E5AD;--apoio:#723147;
   --bg:#F6F4F1;--s1:#FFFFFF;--s2:#F2EEE9;--s3:#E8E2DB;--s4:#DDD5CD;
@@ -187,7 +189,7 @@ textarea.inp{min-height:110px;resize:vertical;line-height:1.5}
 .poster::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,10,11,0) 35%,rgba(13,10,11,.9))}
 .poster .l{position:absolute;left:14px;top:10px;z-index:2;font:800 3.4rem/1 var(--display);line-height:1;color:var(--creme);letter-spacing:-.04em;text-shadow:0 4px 20px rgba(0,0,0,.25)}
 .poster .pinfo{position:absolute;left:14px;right:14px;bottom:14px;z-index:2}
-.poster .pinfo b{display:block;font:800 1.15rem/1.1 var(--display);text-transform:uppercase}
+.poster .pinfo b{display:block;font:800 clamp(.7rem,3.6vw,1.15rem)/1.1 var(--display);text-transform:uppercase}
 .poster .pinfo small{display:block;margin:2px 0 10px;color:rgba(255,255,255,.75);font-size:.8rem}
 @media (min-width:980px){.vitrine{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);overflow:visible;margin:0;padding:0}}
 .continuar{display:grid;grid-template-columns:132px 1fr;gap:16px;align-items:center;text-decoration:none}
